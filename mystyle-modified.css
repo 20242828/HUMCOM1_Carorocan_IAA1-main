@@ -1,0 +1,9 @@
+/* MODIFIED: light pink, brown heading */
+body {
+  background-color: #ffd0fb;
+}
+
+h1 {
+  color: rgb(70, 45, 0);
+  margin-left: 40px;
+}
